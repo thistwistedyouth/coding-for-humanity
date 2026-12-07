@@ -1,0 +1,92 @@
+/* Coding for Humanity. One page, one stylesheet, no scripts, no fonts to fetch.
+   The look: daylight ground, ink, one blue. The one loud thing is the test bar. */
+:root {
+  --ground: #edf2ee;
+  --ink: #10201a;
+  --blue: #2440c8;
+  --blue-deep: #1a2f96;
+  --quiet: #55655d;
+  --line: #c4cfc8;
+  --sheet: #ffffff;
+  --measure: 40rem;
+  --wide: 64rem;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+a { color: var(--blue); text-underline-offset: 0.18em; }
+a:hover { color: var(--blue-deep); }
+a:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 3px; }
+.skip { position: absolute; left: -9999px; top: 0; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--sheet); padding: 0.5rem 0.75rem; z-index: 5; }
+
+.top, main, .foot { max-width: var(--wide); margin: 0 auto; padding-left: 1.25rem; padding-right: 1.25rem; }
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.25rem 1.5rem; padding-top: 1rem; padding-bottom: 1rem; }
+.name { font-weight: 800; letter-spacing: -0.02em; color: var(--ink); text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
+.top nav { display: flex; gap: 1.25rem; }
+.top nav a { min-height: 44px; display: inline-flex; align-items: center; color: var(--ink); }
+
+h1, h2 { letter-spacing: -0.03em; margin: 0; }
+h1 { font-size: clamp(2.6rem, 9.5vw, 5.75rem); font-weight: 800; line-height: 0.98; max-width: 13ch; }
+h2 { font-size: clamp(1.6rem, 4.4vw, 2.4rem); font-weight: 750; line-height: 1.1; margin-bottom: 1rem; }
+p, ul, ol { margin: 0 0 1rem; }
+
+main > section { padding-top: clamp(3rem, 8vw, 5.5rem); }
+main > section > p, main > section > ul, main > section > ol, main > section > h2 { max-width: var(--measure); }
+
+.opening { padding-top: clamp(1.5rem, 6vw, 4rem); }
+.lead { font-size: clamp(1.2rem, 2.6vw, 1.45rem); line-height: 1.45; margin-top: 1.5rem; }
+.ways { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.5rem; margin-top: 1.75rem; }
+.ways a { min-height: 48px; display: inline-flex; align-items: center; }
+.key { background: var(--blue); color: #fff; text-decoration: none; font-weight: 700; padding: 0 1.5rem; border-radius: 6px; }
+.key:hover { background: var(--blue-deep); color: #fff; }
+
+/* The test: what it took, what it gives back. */
+.test { margin: clamp(2.5rem, 7vw, 4.5rem) 0 0; }
+.bar { display: flex; gap: 6px; height: clamp(3.5rem, 11vw, 6.5rem); }
+.took { flex: 1 1 0; border: 2px solid var(--ink); border-radius: 4px; background: repeating-linear-gradient(135deg, var(--ink) 0 2px, transparent 2px 9px); }
+.gives { flex: 7 1 0; background: var(--blue); border-radius: 4px; }
+.test figcaption { display: flex; flex-wrap: wrap; gap: 0.4rem 2rem; margin-top: 0.9rem; font-size: 1rem; }
+.legend { display: inline-flex; align-items: center; gap: 0.55rem; font-weight: 700; }
+.swatch { width: 1.1rem; height: 1.1rem; border-radius: 3px; flex: none; }
+.swatch-took { border: 2px solid var(--ink); background: repeating-linear-gradient(135deg, var(--ink) 0 2px, transparent 2px 6px); }
+.swatch-gives { background: var(--blue); }
+.note { flex-basis: 100%; color: var(--quiet); max-width: var(--measure); }
+
+.aim h2 { font-size: clamp(2rem, 6.5vw, 3.6rem); max-width: 16ch; line-height: 1.02; }
+
+.questions { list-style: none; padding: 0; }
+.questions li { padding: 0.85rem 0; border-top: 2px solid var(--ink); }
+.questions li:last-child { border-bottom: 2px solid var(--ink); }
+.steps { padding-left: 1.4rem; }
+.steps li { margin-bottom: 0.4rem; }
+
+/* The pledge is the one thing on paper: a sheet to sign. */
+.sheet { background: var(--sheet); border: 2px solid var(--ink); border-radius: 6px; padding: clamp(1.5rem, 5vw, 3rem); max-width: 46rem; }
+.sheet .open { font-size: clamp(1.4rem, 3.4vw, 1.9rem); font-weight: 750; letter-spacing: -0.02em; line-height: 1.2; }
+.sheet ol { padding-left: 1.4rem; }
+.sheet ol li { margin-bottom: 0.7rem; padding-left: 0.25rem; }
+.sign { display: flex; align-items: flex-end; gap: 0.75rem; margin: 2.25rem 0 0.5rem; }
+.cross { font-size: 1.6rem; font-weight: 800; line-height: 1; color: var(--blue); }
+.line { flex: 1 1 auto; border-bottom: 2px dashed var(--ink); height: 1px; margin-bottom: 0.3rem; }
+.status { font-weight: 700; }
+.draft { color: var(--quiet); font-size: 1rem; margin-bottom: 0; }
+
+.foot { color: var(--quiet); font-size: 1rem; padding-top: clamp(3rem, 8vw, 5rem); padding-bottom: 3rem; }
+.foot p { max-width: var(--measure); border-top: 1px solid var(--line); padding-top: 1rem; }
+.foot p + p { border-top: 0; padding-top: 0; }
+.foot a { color: var(--ink); }
+
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (forced-colors: active) {
+  .gives, .swatch-gives { background: Highlight; }
+  .key { border: 2px solid ButtonText; }
+}
+@media print { .top nav, .ways { display: none; } body { background: #fff; } }
