@@ -51,7 +51,17 @@ Do not keep the address. Keep a fingerprint of it.
 ### At a million
 A shared hosting package limits how many emails it will send in an hour. Long before a million, the sending would move to a service made for it. That is a later decision, and it does not change what is kept.
 
+### A name to show (his answer, 7 Dec, 01:27: "Name")
+A shown name is the one thing kept that a person can be known by, so it is kept carefully.
+- THE NAME IS WHAT THE SIGNER TYPES, short, and shown as plain words only. A first name and an initial is enough, and the page says so.
+- IT SHOWS ONLY AFTER THE LINK IN THE EMAIL IS PRESSED. An unconfirmed name is never shown and is deleted after a few days.
+- EVERY CONFIRMING EMAIL CARRIES A SECOND LINK: remove my pledge. It works without the address being kept.
+- A MILLION NAMES IS NOT ONE PAGE. The page shows the count and the newest few; the rest is paged.
+- A NAME CAN BE SOMEONE ELSE'S, OR RUDE. So: a short list of words that are refused, a way for anyone to report a name, and Clive able to take one down. While the numbers are small, names could wait for his yes before they show: his to decide.
+- THE PRIVACY NOTE says a name and a fingerprint are kept, why, for how long, and how to have them removed.
+
 ### Clive's to answer before brief 02
+ANSWERED, 7 Dec, 01:27: 1, "fine". 2, "Name". STILL OPEN: 3 and 4, and how names are shown (above).
 1. Is it all right for this site to have a small database and a little server code, for signing only?
 2. Does a signer give a name to be shown, or is it a count and nothing else? (A count alone keeps the least.)
 3. Whose name stands on the privacy note as the one responsible?

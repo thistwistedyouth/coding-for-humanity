@@ -10,13 +10,13 @@ SIGNING IS NOT BUILT. The page says so. The plan for it, and four questions for 
 
 1. Clive: open https://codingforhumanity.com/ and look. It was read there at 01:18 and had the page; a new name can still take a few hours to be found everywhere.
 2. Clive: read the pledge's four lines and the page's words, and change any.
-3. Clive: answer the four questions on signing (`docs/PLAN.md`).
+3. Clive: two of the four questions on signing are answered (a database is fine; a name is shown). Still his: whose name stands on the privacy note, whether the pledge's lines are settled, and how names are shown (`docs/PLAN.md`, section 3).
 4. Then brief 02: signing, built to his answers.
 
 ## Waiting for Clive
 
 - The words: the pledge is a first draft made from what he said on 7 Dec.
-- The four questions on signing.
+- The last two questions on signing, and how names are shown.
 - Who keeps this project after him, and how they are chosen (his idea of 7 Dec, not decided).
 
 ## Known issues
