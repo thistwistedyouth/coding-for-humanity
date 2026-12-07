@@ -60,6 +60,16 @@ A shown name is the one thing kept that a person can be known by, so it is kept 
 - A NAME CAN BE SOMEONE ELSE'S, OR RUDE. So: a short list of words that are refused, a way for anyone to report a name, and Clive able to take one down. While the numbers are small, names could wait for his yes before they show: his to decide.
 - THE PRIVACY NOTE says a name and a fingerprint are kept, why, for how long, and how to have them removed.
 
+### Something back for a signer (his idea, 7 Dec, 01:30; not decided)
+"their should be a benefit to the people pledging they get an ethical coding badge for their site and a link from this site?"
+
+A session's view, his to overrule:
+- THE BADGE: YES. Given to everyone whose pledge is confirmed. A small picture they download and keep with their own site, so nothing calls back here and this site never sees their visitors.
+- WHAT IT SAYS MATTERS. "Ethical coder" would be a claim nobody has checked, and anyone could wear it. "I signed the Coding for Humanity pledge" is true, and it can link to the pledge so a visitor can read what was signed.
+- THE LINK FROM HERE: CAREFULLY. A page of links to signers' sites is what link-sellers and bots look for, and the aim is no bots. It also reads as this site vouching for whatever is linked.
+- SO, IF LINKS ARE WANTED: a link shows only after Clive has looked at the site and said yes; it is marked so that search engines give it no weight, which takes away the reason to sign for a link; and a link can be taken down.
+- A SMALLER, SAFER FORM: every signer gets the badge and their name; a short list of projects made to the pledge, chosen by hand, gets the links.
+
 ### Clive's to answer before brief 02
 ANSWERED, 7 Dec, 01:27: 1, "fine". 2, "Name". STILL OPEN: 3 and 4, and how names are shown (above).
 1. Is it all right for this site to have a small database and a little server code, for signing only?
