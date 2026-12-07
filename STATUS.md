@@ -2,13 +2,13 @@
 
 ## Now (2026-12-07)
 
-THE BONES ARE UP (brief 01, diary 001, about 01:40). One page in `public/`: the case, four questions, the pledge as a first draft, how signing will work, and what to do today. No scripts, nothing loaded from elsewhere, 12 kilobytes. The upload runs on every save to `main`.
+THE BONES ARE UP (brief 01, diary 001; saved at 01:17 and live twenty seconds later, under six minutes from his message of 01:12). One page in `public/`: the case, four questions, the pledge as a first draft, how signing will work, and what to do today. No scripts, nothing loaded from elsewhere, 12 kilobytes. The upload runs on every save to `main`.
 
 SIGNING IS NOT BUILT. The page says so. The plan for it, and four questions for Clive, are in `docs/PLAN.md`, "Signing".
 
 ## Next
 
-1. Clive: open https://codingforhumanity.com/ and look. A new name can take a few hours to be found.
+1. Clive: open https://codingforhumanity.com/ and look. It was read there at 01:18 and had the page; a new name can still take a few hours to be found everywhere.
 2. Clive: read the pledge's four lines and the page's words, and change any.
 3. Clive: answer the four questions on signing (`docs/PLAN.md`).
 4. Then brief 02: signing, built to his answers.

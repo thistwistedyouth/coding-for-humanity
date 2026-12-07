@@ -1,6 +1,6 @@
-# 001: The bones, in half an hour
+# 001: The bones, in six minutes
 
-7 December 2026, about 01:40.
+7 December 2026, 01:17.
 
 ## What he asked
 01:12: "can we get the bones of a site up to show how quick it can be I would like it as a nicely presented page explaining how ai coding can and should be done more efficiently and should create benefits that outweigh the energy needed to create the product."
@@ -10,7 +10,7 @@
 - 00:37. The name is bought. Plain files, on a Linux package.
 - 00:54. The code has a home on GitHub, and the four entries for the upload are typed in.
 - 01:12. He says what the page is for.
-- About 01:40. The page is saved to `main` and the upload runs.
+- 01:17. The page is saved to `main`. Twenty seconds later the upload has run and the page is live: under six minutes from his message.
 
 ## What was built
 One page: the case, four questions, a pledge of four lines, and how signing will work. It runs no scripts and fetches nothing from anywhere else, and it weighs 12 kilobytes.
