@@ -16,7 +16,7 @@ One page, `public/index.html`:
 3. What a build costs: two figures, each with its source, read on 6 Dec 2026.
 4. Spend it once.
 5. Four questions before you build.
-6. The pledge: four lines, a first draft.
+6. The pledge, in Clive's own words of 01:33: two sentences and a question.
 7. How signing will work: three steps, and what an email address is used for.
 8. What you can do today.
 
@@ -71,7 +71,7 @@ A session's view, his to overrule:
 - A SMALLER, SAFER FORM: every signer gets the badge and their name; a short list of projects made to the pledge, chosen by hand, gets the links.
 
 ### Clive's to answer before brief 02
-ANSWERED, 7 Dec, 01:27: 1, "fine". 2, "Name". STILL OPEN: 3 and 4, and how names are shown (above).
+ANSWERED, 7 Dec, 01:27: 1, "fine". 2, "Name". ANSWERED, 01:33: 3, The Matlock Therapy Centre Ltd (his words: "The Matlock Therapy"). 4, the pledge is his own words now (`DECISIONS.md`). STILL OPEN: whether names show straight away or wait for his yes, and whether signers get links (above).
 1. Is it all right for this site to have a small database and a little server code, for signing only?
 2. Does a signer give a name to be shown, or is it a count and nothing else? (A count alone keeps the least.)
 3. Whose name stands on the privacy note as the one responsible?

@@ -15,9 +15,8 @@ It was begun in one evening, on 7 December 2026, as an example project of the [Q
 `CLAUDE.md` for the rules, `STATUS.md` for where it stands, `docs/PLAN.md` for the plan, `docs/diary/` for how it got here.
 
 ## The pledge
-1. Build what helps.
-2. Count the cost.
-3. Give back more than it took.
-4. Build it well, once.
+I pledge to use AI to make others' lives better. I will not use more energy than the problem should take to solve.
 
-A first draft. The words may change before signing opens.
+Ask yourself a question. Would you burn a tree for this?
+
+Clive's words, 7 December 2026.

@@ -70,9 +70,9 @@ main > section > p, main > section > ul, main > section > ol, main > section > h
 
 /* The pledge is the one thing on paper: a sheet to sign. */
 .sheet { background: var(--sheet); border: 2px solid var(--ink); border-radius: 6px; padding: clamp(1.5rem, 5vw, 3rem); max-width: 46rem; }
-.sheet .open { font-size: clamp(1.4rem, 3.4vw, 1.9rem); font-weight: 750; letter-spacing: -0.02em; line-height: 1.2; }
-.sheet ol { padding-left: 1.4rem; }
-.sheet ol li { margin-bottom: 0.7rem; padding-left: 0.25rem; }
+.vow { font-size: clamp(1.3rem, 3.2vw, 1.75rem); font-weight: 650; letter-spacing: -0.015em; line-height: 1.25; max-width: 24ch; margin-bottom: 0.9rem; }
+.ask-lead { margin: 1.75rem 0 0.25rem; color: var(--quiet); }
+.ask { font-size: clamp(1.9rem, 6vw, 3.2rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.02; max-width: 12ch; margin-bottom: 0; }
 .sign { display: flex; align-items: flex-end; gap: 0.75rem; margin: 2.25rem 0 0.5rem; }
 .cross { font-size: 1.6rem; font-weight: 800; line-height: 1; color: var(--blue); }
 .line { flex: 1 1 auto; border-bottom: 2px dashed var(--ink); height: 1px; margin-bottom: 0.3rem; }
